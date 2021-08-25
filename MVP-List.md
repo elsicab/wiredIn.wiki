@@ -1,6 +1,6 @@
 ## MVP List 
 
-wiredIn, a LinkedIn clone, is a social media platform which is primarily used for professional networking as well as job searching. The platform enables professionals to post their resume and employers to post their job openings while successfully connecting one to the other. 
+wiredIn, a LinkedIn clone, is a social media platform that is primarily used for professional networking as well as job searching. The platform enables professionals to post their resumes and employers to post their job openings while successfully connecting one to the other.
 
 ### 1. Hosting on Heroku (0.5 Days)
 ### 2. Authentication (2 Days)
