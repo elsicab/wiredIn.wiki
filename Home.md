@@ -1,9 +1,9 @@
-Welcome to the u-connect wiki!
+Welcome to the wiredIn wiki!
 
 
-## Uconnect Design Documents 
+## wiredIn Design Documents 
 
-[Uconnect Live](link)
+[wiredIn Live](link)
 
 + [MVP List](link)
 + [Database Schema](link)
