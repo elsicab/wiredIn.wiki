@@ -5,7 +5,7 @@ Welcome to the wiredIn wiki!
 
 [wiredIn Live](link)
 
-+ [MVP List](link)
++ [MVP List](https://github.com/elsicab/wiredIn/wiki/MVP-List)
 + [Database Schema](link)
 + [Sample State](link)
 + [Frontend Routes and Components](link)
