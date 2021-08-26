@@ -148,4 +148,4 @@
 * index on `author_id`
 * index on `post_id`
 * `author_id` references `users`
-* `likable_id` references `posts`
+* `post_id` references `posts`
