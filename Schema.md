@@ -13,6 +13,8 @@
 |    `created_at`   	|  datetime 	|            not null           	|
 |    `updated_at`   	|  datetime 	|            not null           	|
 
+* index on `email`
+* index on `session_token`
 
 ***
 
@@ -33,6 +35,10 @@
 |    `created_at`    	|  datetime 	|            not null           	|
 |    `updated_at`    	|  datetime 	|            not null           	|
 
+* index on `first_name`
+* index on `last_name`
+* index on `user__id`
+* `user_id` references `users`
 
 ***
 
@@ -50,9 +56,13 @@
 |     `end`     	|   string  	|                               	|
 |  `activities` 	|    text   	|                               	|
 |     `gpa`     	|  integer  	|                               	|
-|  `created_a`t 	|  datetime 	|            not null           	|
+|  `created_at` 	|  datetime 	|            not null           	|
 |  `updated_at` 	|  datetime 	|            not null           	|
 
+* index on `user_id`
+* index on `profile_id`
+* `user_id` references `users`
+* `profile_id` references `profile`
 ***
 
 ### `experience`
@@ -72,6 +82,10 @@
 |  `created_at` 	|  datetime 	|            not null           	|
 |  `updated_at` 	|  datetime 	|            not null           	|
 
+* index on `user_id`
+* index on `profile_id`
+* `user_id` references `users`
+* `profile_id` references `profile`
 ***
 
 ### `connections`
@@ -83,6 +97,10 @@
 |  `created_at`  	|  datetime 	|            not null            	|
 |  `updated_at`  	|  datetime 	|            not null            	|
 
+* index on `connector_id`
+* index on `connected_id
+* `connector_id` references `users`
+* `connected_id` references `users`
 ***
 ### `posts`
 |  column name 	| data type 	|            details            	|
@@ -92,6 +110,10 @@
 |    `body`    	|    text   	|            not null           	|
 | `created_at` 	|  datetime 	|            not null           	|
 | `updated_at` 	|  datetime 	|            not null           	|
+
+* index on `author_id`
+* `author_id` references `users`
+
 ***
 
 ### `likes`
@@ -104,6 +126,12 @@
 | `created_at` 	|  datetime 	|            not null            	|
 | `updated_at` 	|  datetime 	|            not null            	|
 
+* index on `liker_id`
+* index on `likable_id`
+* `liker_id` references `users`
+* `likable_id` references `comments` or `posts`
+* `type` references `comments` or `posts`
+
 ***
 ### `comments`
 |  column name 	| data type 	|            details            	|
@@ -114,3 +142,8 @@
 |    `body`    	|    text   	|            not null           	|
 | `created_at` 	|  datetime 	|            not null           	|
 | `updated_at` 	|  datetime 	|            not null           	|
+
+* index on `author_id`
+* index on `post_id`
+* `author_id` references `users`
+* `likable_id` references `posts`
