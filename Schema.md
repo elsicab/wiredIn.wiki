@@ -38,6 +38,7 @@
 * index on `first_name`
 * index on `last_name`
 * index on `user__id`
+* index on `[:user_id, :id]`, unique: true
 * `user_id` references `users`
 
 ***
@@ -98,7 +99,8 @@
 |  `updated_at`  	|  datetime 	|            not null            	|
 
 * index on `connector_id`
-* index on `connected_id
+* index on `connected_id`
+* index on `[:connector_id, :connected_id]`, unique: true
 * `connector_id` references `users`
 * `connected_id` references `users`
 ***
