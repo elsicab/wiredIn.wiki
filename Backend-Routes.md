@@ -5,9 +5,11 @@
 
 ## API Endpoints 
 ### `users`
-* `POST /`
-* `PATCH /`
-* `DELETE /`
+* `GET /api/users` - returns all users 
+* `POST /api/users` - allows new user sign up
+* `GET /api/users/:id` - returns information on a particular user 
+* `PATCH /api/users/:id` - edits user 
+* `DELETE /users/:id` - deletes user 
 ### `session`
 * `POST /api/session` - log in: returns the current users information
 * `DELETE api/session` - log out: returns to log in page
