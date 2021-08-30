@@ -31,6 +31,54 @@
                 industry: "Software"
             },
         },
+        //in the profilre, current user can see user id 8 education and experience 
+        education: {
+            18: {
+                school: "Miami Dade College", 
+                degree: "Associates in Art", 
+                field: "Computer Science", 
+                start: "August 2010", 
+                end: "May 2012", 
+                gpa: 3.7
+            }, 
+            26: {
+                school: "University of Miami", 
+                degree: "Bachelors in Computer Science", 
+                field: "Computer Science", 
+                start: "August 2012", 
+                end: "December 2014",
+                gpa: 3.2
+            }, 
+            3: {
+                school: "University of Miami", 
+                degree: "Masters in Business Administration"
+            },
+        },
+        experience : {
+            5: {
+                title: "Sales Representative", 
+                company: "Best Buy", 
+                location: "Doral, Florida",
+                start: "August 2011", 
+                end: "June 2012"
+            }, 
+            23: {
+                title: "Geek Squad", 
+                company: "Best Buy", 
+                location: "Doral, Florida",
+                start: "June 2012", 
+                end: "September 2013", 
+                industry: "IT", 
+            }, 
+            12: {
+                title: "Intern (JAVA)", 
+                company: "ERT Logisitcs", 
+                location: "Davie, Florida",
+                start: "January 2014", 
+                end: "May 2014", 
+                industry: "Software Development"
+            },
+        },
         //once in the profile, the current user can see who user id 8 is connected too and 
         //if they share connections.
         connections: {
@@ -70,33 +118,37 @@
                 id: 11, 
                 author_id: 8, 
                 body: "Has anyone ever interviewed at Ultimate Software?", 
-                created_at: "04/10/2021 10:07 PM" //created at will have date and time post was made
+                created_at: "04/10/2021 10:07 PM", //created at will have date and time post was made
                 liked: false //if current user has like the post
             }, 
             21: {
                 id: 21, 
                 author_id: 8, 
                 body: "DevOps roles are super in-demand at many tech companies.", 
-                created_at: "04/19/2021 12:40 AM" 
+                created_at: "04/19/2021 12:40 AM", 
                 liked: true 
             }, 
             7: {
                 id: 7, 
                 author_id: 8, 
                 body: "Django... is it worth learning?", 
-                created_at: "05/02/2021 09:27 PM" 
+                created_at: "05/02/2021 09:27 PM", 
                 liked: true 
             }, 
             32: {
                 id: 32, 
                 author_id: 8, 
                 body: "Happy to be joining the Ultimate family this fall", 
-                created_at: "06/27/2021 02:01 PM" 
+                created_at: "06/27/2021 02:01 PM", 
                 liked: true 
-            }
-        }
+            },
+        },
+    },
+    errors: {
+        login: ["Invalid Credentials- Please try again."],
+        postSubmit: ["Error: Post cannot be more than 300 characters"],
+        commentSubmit: ["Error: Comment cannot be more than 300 characters"]
     }
 }
-
 
 ```
