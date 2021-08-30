@@ -9,7 +9,7 @@ Welcome to the wiredIn wiki!
 + [Database Schema](https://github.com/elsicab/wiredIn/wiki/Schema)
 + [Sample State](link)
 + [Frontend Routes and Components](link)
-+ [Backend Routes](link)
++ [Backend Routes](https://github.com/elsicab/wiredIn/wiki/Backend-Routes)
 
 
 
