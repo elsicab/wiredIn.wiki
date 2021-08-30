@@ -13,8 +13,8 @@
 |    `created_at`   	|  datetime 	|            not null           	|
 |    `updated_at`   	|  datetime 	|            not null           	|
 
-* index on `email`
-* index on `session_token`
+* index on `email, unique:true`
+* index on `session_token, unique:true`
 
 ***
 
@@ -100,7 +100,7 @@
 
 * index on `connector_id`
 * index on `connected_id`
-* index on `[:connector_id, :connected_id]`, unique: true
+* index on `[:connector_id, :connected_id], unique: true`
 * `connector_id` references `users`
 * `connected_id` references `users`
 ***
