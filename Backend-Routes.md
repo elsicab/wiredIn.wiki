@@ -9,7 +9,7 @@
 * `POST /api/users` - allows new user sign up
 * `GET /api/users/:id` - returns information on a particular user 
 * `PATCH /api/users/:id` - edits user 
-* `DELETE /users/:id` - deletes user 
+* `DELETE /api/users/:id` - deletes user (if user is current user)
 ### `session`
 * `POST /api/session` - log in: returns the current users information
 * `DELETE api/session` - log out: returns to log in page
