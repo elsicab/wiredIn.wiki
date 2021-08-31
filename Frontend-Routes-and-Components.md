@@ -28,6 +28,7 @@
   * `MainFeed`
      * `Posts` 
         * `Comments`   
+           *`Replies`  
         * `Likes`
   * `RightNavbar`
      * `NewsLinks`
@@ -61,7 +62,7 @@
 
 ***
 ### Modals
-* edit profile
-* add experience 
-* add education
-* create post
+* ediProfile
+* addExperience 
+* addEducation
+* createPost
