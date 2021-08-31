@@ -144,6 +144,15 @@
             },
         },
     },
+    ui: {
+        loading: false, 
+        modal: "addExperience", 
+        modal: "addEducation", 
+        modal: "editProfile"
+    }, 
+    session: {
+        currentUserId: 5
+    },
     errors: {
         login: ["Invalid Credentials- Please try again."],
         postSubmit: ["Error: Post cannot be more than 300 characters"],
