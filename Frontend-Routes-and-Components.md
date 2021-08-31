@@ -3,6 +3,7 @@
 ### Organization for Frontend Components:
 * Root
   * App 
+    * `Navbar` (Links in navbar change in accordance if signed in or not)
     * [Main Component]
 
 ***
@@ -40,23 +41,27 @@
         * `ProfileViews` 
      * `Activity`
         * `Connections`
+* `/user/:id/network`
+     * `Connections`
+        * `ConnectionList`
+        * `AddConnections`
 * `/user/:id` (visiting another connected user's page)
    * `Profile` (access to all information provided by profile owner)
-* `/user/:id` (visiting another user's page which is not a connection)
-   * `Profile` (access to basic information provided by profile owner (example: name, picture))
 ***
 
 ### Either
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* `/search`
+   * `SearchBar`
+      * `Results`
+         * `People`
+         * `Jobs`
+* `/user/:id` (visiting another user's page which is not a connection)
+   * `Profile` (access to basic information provided by profile owner (example: name, picture))
+   * `AddConnection`
 
 ***
 ### Modals
+* edit profile
 * add experience 
 * add education
 * create post
