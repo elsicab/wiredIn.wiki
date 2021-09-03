@@ -60,9 +60,9 @@
    * `Profile` (access to basic information provided by profile owner (example: name, picture))
    * `AddConnection`
    * `Activity`
-       *`Comments`
-       *`Liked`
-       *`Shared`
+       * `Posts`
+       * `Liked`
+       * `Shared`
 
 
 ***
