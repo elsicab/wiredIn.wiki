@@ -34,6 +34,7 @@
         //in the profilre, current user can see user id 8 education and experience 
         education: {
             18: {
+                user_id: 8,
                 school: "Miami Dade College", 
                 degree: "Associates in Art", 
                 field: "Computer Science", 
@@ -42,6 +43,7 @@
                 gpa: 3.7
             }, 
             26: {
+                user_id: 8,
                 school: "University of Miami", 
                 degree: "Bachelors in Computer Science", 
                 field: "Computer Science", 
@@ -50,12 +52,14 @@
                 gpa: 3.2
             }, 
             3: {
+                user_id: 8,
                 school: "University of Miami", 
                 degree: "Masters in Business Administration"
             },
         },
         experience : {
             5: {
+                user_id: 8,
                 title: "Sales Representative", 
                 company: "Best Buy", 
                 location: "Doral, Florida",
@@ -63,6 +67,7 @@
                 end: "June 2012"
             }, 
             23: {
+                user_id: 8,
                 title: "Geek Squad", 
                 company: "Best Buy", 
                 location: "Doral, Florida",
@@ -71,8 +76,9 @@
                 industry: "IT", 
             }, 
             12: {
+                user_id: 8,
                 title: "Intern (JAVA)", 
-                company: "ERT Logisitcs", 
+                company: "ERT Logistics", 
                 location: "Davie, Florida",
                 start: "January 2014", 
                 end: "May 2014", 
@@ -143,6 +149,60 @@
                 liked: true 
             },
         },
+        //current user can also acces user id 8 comments and replies 
+        comments:{
+            9: {
+                id: 9, 
+                author_id: 14, 
+                post_id: 32,
+                body: "Congratualtions! I wish you the best on this new career path"
+            },
+            24: {
+                id: 21,
+                author_id: 26,
+                post_id: 17,
+                body: "I'm actually between React and Angular right now, don't know which to learn."
+            },
+            4: {
+                id: 4,
+                author_id: 8,
+                post_id: 2,
+                body: "I interviewed with them once. Just your basic java questions."
+            },
+            11: {
+                id: 11,
+                author_id: 5,
+                post_id: 21,
+                body: "Great news because that's what I want to pursue"
+            },
+        },
+        //current user can also acces user id 8 likes 
+        likes: {
+            12: {
+                id: 12,
+                liker_id: 8,
+                likable_id: 21,
+                type: "post"
+            },
+            19: {
+                id: 19,
+                liker_id: 5,
+                likable_id: 32,
+                type: "post"
+            },
+            5: {
+                id: 5,
+                liker_id: 12,
+                likable_id: 9,
+                type: "comment"
+            },
+            22: {
+                id: 22,
+                liker_id: 1,
+                likable_id: 14,
+                type: "comment"
+            },
+        },
     },
     ui: {
         loading: false, 
@@ -159,5 +219,7 @@
         commentSubmit: ["Error: Comment cannot be more than 300 characters"]
     }
 }
+
+
 
 ```
