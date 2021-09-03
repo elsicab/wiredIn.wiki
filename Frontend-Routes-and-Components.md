@@ -59,10 +59,15 @@
 * `/user/:id` (visiting another user's page which is not a connection)
    * `Profile` (access to basic information provided by profile owner (example: name, picture))
    * `AddConnection`
+   * `Activity`
+       *`Comments`
+       *`Liked`
+       *`Shared`
+
 
 ***
 ### Modals
-* ediProfile
+* editProfile
 * addExperience 
 * addEducation
 * createPost
