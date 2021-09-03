@@ -154,25 +154,25 @@
             9: {
                 id: 9, 
                 author_id: 14, 
-                post_id: 32,
+                parent_id: 32,
                 body: "Congratualtions! I wish you the best on this new career path"
             },
             24: {
                 id: 21,
                 author_id: 26,
-                post_id: 17,
+                parent_id: 17,
                 body: "I'm actually between React and Angular right now, don't know which to learn."
             },
             4: {
                 id: 4,
                 author_id: 8,
-                post_id: 2,
+                parent_id: 2,
                 body: "I interviewed with them once. Just your basic java questions."
             },
             11: {
                 id: 11,
                 author_id: 5,
-                post_id: 21,
+                parent_id: 21,
                 body: "Great news because that's what I want to pursue"
             },
         },
