@@ -9,7 +9,9 @@
 |        `id`       	|  integer  	| not null, unique, primary key 	|
 |      `email`      	|   string  	|   not null, unique, indexed   	|
 |     `handle`  	|   string  	|   not null, indexed, unique   	|
-|  `session_token`  	|   string  	|   not null, indexed, unique   	|
+|   `first_name`  	|   string  	|       not null, indexed   	        |
+|   `last_name`  	|   string  	|       not null, indexed   	        |
+|  `session_token`  	|   string  	|       not null, indexed         	|
 | `password_digest` 	|   string  	|            not null           	|
 |    `created_at`   	|  datetime 	|            not null           	|
 |    `updated_at`   	|  datetime 	|            not null           	|
@@ -17,6 +19,8 @@
 * index on `email, unique:true`
 * index on `handle, unique:true`
 * index on `session_token, unique:true`
+* index on `first_name`
+* index on `last_name`
 
 ***
 
@@ -55,10 +59,10 @@
 |    `school`   	|   string  	|            not null           	|
 |    `degree`   	|   string  	|                               	|
 |    `field`    	|   string  	|                               	|
-|    `start`    	|   string  	|                               	|
-|     `end`     	|   string  	|                               	|
+|    `start`    	|   datetime  	|                               	|
+|     `end`     	|   datetime  	|                               	|
 |  `activities` 	|    text   	|                               	|
-|     `gpa`     	|  integer  	|                               	|
+|     `gpa`     	|  float  	|                               	|
 |  `created_at` 	|  datetime 	|            not null           	|
 |  `updated_at` 	|  datetime 	|            not null           	|
 
@@ -78,8 +82,8 @@
 |    `title`    	|   string  	|            not null           	|
 |   `company`   	|   string  	|            not null           	|
 |   `location`  	|   string  	|                               	|
-|    `start`    	|   string  	|                               	|
-|     `end`     	|   string  	|                               	|
+|    `start`    	|   datetime  	|            not null                 	|
+|     `end`     	|   datetime  	|            not null                  	|
 |   `industry`  	|   string  	|                               	|
 | `description` 	|    text   	|                               	|
 |  `created_at` 	|  datetime 	|            not null           	|
@@ -142,7 +146,7 @@
 |:------------:	|:---------:	|:-----------------------------:	|
 |     `id`     	|  integer  	| not null, unique, primary key 	|
 |  `author_id` 	|  integer  	|     not null, foreign key, indexed    |
-|   `post_id`  	|  integer  	|     not null, foreign key, indexed    |
+|   `parent_id` |  integer  	|     not null, foreign key, indexed    |
 |    `body`    	|    text   	|            not null           	|
 | `created_at` 	|  datetime 	|            not null           	|
 | `updated_at` 	|  datetime 	|            not null           	|
@@ -150,4 +154,4 @@
 * index on `author_id`
 * index on `post_id`
 * `author_id` references `users`
-* `post_id` references `posts`
+* `parent_id` references `posts`
